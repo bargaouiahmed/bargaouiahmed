@@ -10,6 +10,7 @@ I'm **backend-oriented** with a focus on:
 - 🏗️ **Architecture & Design** - Building scalable, well-structured systems
 - ⚡ **Performance Optimization** - Making applications faster and more efficient
 - 🤖 **AI-Augmented Development** - Leveraging AI tools to accelerate frontend development
+- ![Portfolio](https://portfolio.bahwebdev.com)
 
 ## 💻 Tech Stack
 
