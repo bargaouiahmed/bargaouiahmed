@@ -2,15 +2,24 @@
 
 **Self-Taught Developer | Backend Enthusiast | CS Student @ ISAMM**
 
-I'm a passionate software engineer pursuing a Bachelor's degree in Computer Science at ISAMM. As a self-taught developer, I've cultivated a strong ability to learn independently and dive deep into new technologies.
+I am a passionate software engineer pursuing a Bachelor’s degree in Computer Science at ISAMM. As a self-taught developer, I have built a strong ability to learn independently, analyze systems deeply, and adapt quickly to new technologies.
+
+---
+
+## 🌐 Portfolio
+🔗 https://portfolio.bahwebdev.com
+
+---
 
 ## 🎯 What I Do
 
-I'm **backend-oriented** with a focus on:
-- 🏗️ **Architecture & Design** - Building scalable, well-structured systems
-- ⚡ **Performance Optimization** - Making applications faster and more efficient
-- 🤖 **AI-Augmented Development** - Leveraging AI tools to accelerate frontend development
-- ![Portfolio](https://portfolio.bahwebdev.com)
+I am **backend-oriented**, with a focus on:
+
+- 🏗️ **Architecture & Design** — building scalable, well-structured systems  
+- ⚡ **Performance Optimization** — making applications faster and more efficient  
+- 🤖 **AI-Augmented Development** — leveraging AI tools to accelerate development where it makes sense  
+
+---
 
 ## 💻 Tech Stack
 
@@ -40,23 +49,30 @@ I'm **backend-oriented** with a focus on:
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
 ![Deep Learning](https://img.shields.io/badge/Deep_Learning-FF6F00?style=flat&logo=ai&logoColor=white)
 
+---
+
 ## 🧠 Machine Learning & AI
 
-- 🎓 **Certified in Deep Learning with TensorFlow**
-- 🤖 Experience with **Reinforcement Learning** projects
-- 🔬 Applied AI solutions to real-world problems
-
-## 🛠️ My Approach
-
-- 📚 **Self-Learning** - Expert at researching and mastering new domains independently
-- 🏛️ **Architecture-First** - Strong emphasis on clean, maintainable code structures
-- 🚀 **Optimization-Driven** - Always seeking ways to improve performance
-- 🤝 **Pragmatic** - Use the right tool for the job, including AI assistance when it makes sense
-
-## 📫 Let's Connect
-
-Feel free to reach out if you want to collaborate on projects or discuss technology!
+- 🎓 **Certified in Deep Learning with TensorFlow**  
+- 🤖 Experience with **Reinforcement Learning** projects  
+- 🔬 Applied AI solutions to real-world problems  
 
 ---
 
-*"The best way to predict the future is to implement it."*
+## 🛠️ My Approach
+
+- 📚 **Self-Learning** — strong independent research and learning ability  
+- 🏛️ **Architecture-First** — clean, maintainable, and scalable systems  
+- 🚀 **Optimization-Driven** — performance treated as a core feature  
+- 🤝 **Pragmatic** — the right tool for the job, including AI when it adds value  
+
+---
+
+## 📫 Let's Connect
+
+- 🌐 Portfolio: https://portfolio.bahwebdev.com  
+- 💬 Open to collaboration, technical discussions, and challenging projects  
+
+---
+
+> *“The best way to predict the future is to implement it.”*
