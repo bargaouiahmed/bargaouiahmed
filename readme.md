@@ -4,12 +4,6 @@
 
 I am a passionate software engineer pursuing a Bachelor’s degree in Computer Science at ISAMM. As a self-taught developer, I have built a strong ability to learn independently, analyze systems deeply, and adapt quickly to new technologies.
 
----
-
-## 🌐 Portfolio
-🔗 https://portfolio.bahwebdev.com
-
----
 
 ## 🎯 What I Do
 
