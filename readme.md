@@ -34,6 +34,12 @@ I am **backend-oriented**, with a focus on:
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
 ![.NET MAUI](https://img.shields.io/badge/.NET_MAUI-512BD4?style=flat&logo=dotnet&logoColor=white)
 
+### Desktop
+![Avalonia](https://img.shields.io/badge/Avalonia-8B44AC?style=flat&logo=avaloniaui&logoColor=white)
+![.NET MAUI](https://img.shields.io/badge/.NET_MAUI-512BD4?style=flat&logo=dotnet&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat&logo=electron&logoColor=white)
+
+
 ### Databases
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
@@ -64,7 +70,7 @@ I am **backend-oriented**, with a focus on:
 
 ## 📫 Let's Connect
 
-- 🌐 Portfolio: https://portfolio.bahwebdev.com  
+- 🌐 Portfolio: https://portfolio.softsolution.site  
 - 💬 Open to collaboration, technical discussions, and challenging projects  
 
 ---
